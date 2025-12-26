@@ -1,0 +1,27 @@
+#map {
+    height: 100vh;
+}
+
+#filters {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    background: rgba(255, 255, 255, 0.8);
+    padding: 20px;
+    border-radius: 8px;
+    z-index: 1000;
+}
+
+.filter-button {
+    padding: 10px;
+    margin: 5px;
+    background-color: #5c8e95;
+    color: white;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+.filter-button:hover {
+    background-color: #4a7077;
+}
