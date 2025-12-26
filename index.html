@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Svetsko Prvenstvo 2026 - Mapa</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.7.1/dist/leaflet.css" />
+</head>
+<body>
+
+    <div id="filters">
+        <h3>Filtriraj po zemlji:</h3>
+        <button class="filter-button" id="usa">SAD</button>
+        <button class="filter-button" id="canada">Kanada</button>
+        <button class="filter-button" id="mexico">Meksiko</button>
+
+        <h3>Filtriraj po POI:</h3>
+        <button class="filter-button" id="atm">Bankomati</button>
+        <button class="filter-button" id="hotel">Hoteli</button>
+        <button class="filter-button" id="restaurant">Restorani</button>
+        <button class="filter-button" id="airport">Aerodromi</button>
+        <button class="filter-button" id="stadium">Stadioni</button>
+
+        <h3>Filtriraj po gradovima:</h3>
+        <button class="filter-button" id="los-angeles">Los Angeles</button>
+        <button class="filter-button" id="vancouver">Vankuver</button>
+        <button class="filter-button" id="toronto">Toronto</button>
+        <!-- Add other cities if necessary -->
+    </div>
+
+    <div id="map"></div>
+
+    <script src="script.js"></script>
+    <script src="https://unpkg.com/leaflet@1.7.1/dist/leaflet.js"></script>
+</body>
+</html>
